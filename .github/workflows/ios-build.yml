@@ -1,6 +1,10 @@
 name: iOS Build
 
 on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
   workflow_dispatch:
 
 permissions:
@@ -13,13 +17,21 @@ jobs:
       - uses: actions/checkout@v4
       - name: Show Xcode version
         run: xcodebuild -version
-      - name: Verify project files
+      - name: Verify project layout
         run: |
+          set -eu
           test -f NeuralScene.xcodeproj/project.pbxproj
           test -f NeuralScene.xcodeproj/xcshareddata/xcschemes/NeuralScene.xcscheme
+          test -f NeuralScene/App/NeuralSceneApp.swift
+          test -f NeuralScene/App/ContentView.swift
+          test -f NeuralScene/Renderer/RendererView.swift
+          test -f NeuralScene/Renderer/SceneRenderer.swift
+          test -f NeuralScene/Renderer/OffscreenTargets.swift
+          test -f NeuralScene/Renderer/ComputePass.swift
           test -f NeuralScene/Renderer/Shaders.metal
       - name: Build iOS Simulator
         run: |
+          set -o pipefail
           xcodebuild \
             -project NeuralScene.xcodeproj \
             -scheme NeuralScene \
