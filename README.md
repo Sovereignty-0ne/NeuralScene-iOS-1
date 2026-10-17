@@ -1,3 +1,4 @@
+[![iOS Build](https://github.com/AppelJr/NeuralScene-iOS/actions/workflows/ios-build.yml/badge.svg)](https://github.com/AppelJr/NeuralScene-iOS/actions/workflows/ios-build.yml)
 # NeuralScene iOS — Gate 2 test project
 
 A minimal SwiftUI + Metal iOS app for validating the frozen NeuralScene Gate 1/2 boundary:
