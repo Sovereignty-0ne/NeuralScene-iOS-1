@@ -280,7 +280,7 @@ Outstanding balance.
 20.7 Interpretation: Headings are for convenience and do not control interpretation.
 20.8 Language: The English-language version controls unless a separate written agreement expressly provides otherwise.
 ⸻
-SCHEDULE A — COMMERCIAL ROYALTY SCHEDULE
+## SCHEDULE A — COMMERCIAL ROYALTY SCHEDULE
 Schedule version: A-1.0
 Associated license: SOVEREIGNTY LICENSE 2.2.2
 This schedule must be completed and approved before commercial exploitation is authorized.
@@ -320,9 +320,10 @@ A.4 No commercial authorization by omission
 An incomplete or unsigned Schedule A does not create a calculable royalty rate or grant commercial rights.
 Commercial exploitation requires a completed, valid commercial authorization.
 ⸻
-SCHEDULE B — REPOSITORY OWNERSHIP MANIFEST
+## SCHEDULE B — REPOSITORY OWNERSHIP MANIFEST
 Every repository publishing this license must identify the materials to which the license applies.
 Recommended manifest:
+```
 {
   "manifest_type": "sovereignty-ownership-manifest",
   "manifest_version": "1.0.0",
@@ -354,9 +355,10 @@ Recommended manifest:
     "previous_digest": null
   }
 }
+```
 The manifest must not claim that ownership or authority has been verified until supporting evidence exists.
 ⸻
-SCHEDULE C — VERSION AND INTEGRITY RECORD
+## SCHEDULE C — VERSION AND INTEGRITY RECORD
 Every published license release must preserve the following information:
 Field
 Required value
@@ -393,7 +395,7 @@ Earlier distribution-ledger and recorded-distribution royalty framework
 Revised commercial-exploitation model, royalty accounting, immutable version history, ownership boundaries, and provenance requirements
 Historical versions must remain preserved. This schedule records the stated revision lineage and does not independently establish the publication or legal effectiveness of an earlier version.
 ⸻
-END OF SOVEREIGNTY LICENSE 2.2.2
+## END OF SOVEREIGNTY LICENSE 2.2.2
 Publication rule: Publish this document as an immutable release artifact. Generate its SHA3-512 digest from the final bytes, complete the repository ownership manifest, preserve third-party notices, and associate every covered commercial event with the exact governing license version and commercial schedule.
 Repository publication checklist
 Before placing this in your repositories, apply these gates:
@@ -415,21 +417,3 @@ Historical versions
 Preserved, never overwritten
 SCAR linkage
 License version and digest recorded
-Legal review
-Recommended before commercial enforcement
-Important: The document is drafted, but it is not yet legally validated, cryptographically hashed, or published to your repositories. The royalty percentage remains deliberately unset rather than being invented.
-Suggested repository layout
-repository/
-├── LICENSE
-├── LICENSES/
-│   ├── SOVEREIGNTY-LICENSE-2.2.2.md
-│   ├── VERSION-HISTORY.md
-│   ├── COMMERCIAL-ROYALTY-SCHEDULE.md
-│   └── THIRD-PARTY-NOTICES.md
-├── provenance/
-│   ├── ownership-manifest.json
-│   └── license-integrity.json
-└── scar/
-    └── license-events/
-My recommendation: Publish the same versioned license artifact across repositories where you have verified licensing authority, but give each repository its own ownership manifest. This prevents a single license file from accidentally claiming rights over upstream projects or dependencies.
-The next engineering step would be to generate the actual repository-ready files, validate the manifests and digests, and prepare a dedicated review branch without merging or publishing anything without your approval.
