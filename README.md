@@ -30,4 +30,4 @@ GitHub Actions workflow `.github/workflows/ios-build.yml` builds the simulator t
 
 ## Gate status
 
-Source package created; Xcode build and physical-device execution have **not** been run in this workspace. Gate 2 remains **NOT PASSED** until the required build and on-device evidence is recorded.
+Source package created; Xcode build and physical-device execution have **not** been run in this workspace. Gate 2 remains **NOT YET RUN** until the required build and on-device evidence is recorded.
