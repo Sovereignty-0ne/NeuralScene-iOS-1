@@ -12,6 +12,7 @@
 		A10000000000000000000005 /* OffscreenTargets.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000005 /* OffscreenTargets.swift */; };
 		A10000000000000000000006 /* ComputePass.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000006 /* ComputePass.swift */; };
 		A10000000000000000000007 /* Shaders.metal in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000007 /* Shaders.metal */; };
+		A10000000000000000000008 /* ParallelEvidenceOverlay.swift in Sources */ = {isa = PBXBuildFile; fileRef = B10000000000000000000010 /* ParallelEvidenceOverlay.swift */; };
 /* End PBXBuildFile section */
 /* Begin PBXFileReference section */
 		B10000000000000000000001 /* NeuralSceneApp.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = NeuralSceneApp.swift; sourceTree = "<group>"; };
@@ -23,10 +24,11 @@
 		B10000000000000000000007 /* Shaders.metal */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.metal; path = Shaders.metal; sourceTree = "<group>"; };
 		B10000000000000000000008 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
 		B10000000000000000000009 /* NeuralScene.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = NeuralScene.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		B10000000000000000000010 /* ParallelEvidenceOverlay.swift */ = {isa = PBXFileReference; lastKnownFileType = sourcecode.swift; path = ParallelEvidenceOverlay.swift; sourceTree = "<group>"; };
 /* End PBXFileReference section */
 /* Begin PBXGroup section */
 		C10000000000000000000001 = {isa = PBXGroup; children = (C10000000000000000000002 /* NeuralScene */, C10000000000000000000003 /* Products */,); sourceTree = "<group>"; };
-		C10000000000000000000002 /* NeuralScene */ = {isa = PBXGroup; path = NeuralScene; sourceTree = "<group>"; children = (C10000000000000000000004 /* App */, C10000000000000000000005 /* Renderer */,); };
+		C10000000000000000000002 /* NeuralScene */ = {isa = PBXGroup; path = NeuralScene; sourceTree = "<group>"; children = (C10000000000000000000004 /* App */, C10000000000000000000005 /* Renderer */, B10000000000000000000010 /* ParallelEvidenceOverlay.swift */,); };
 		C10000000000000000000003 /* Products */ = {isa = PBXGroup; name = Products; sourceTree = "<group>"; children = (B10000000000000000000009 /* NeuralScene.app */,); };
 		C10000000000000000000004 /* App */ = {isa = PBXGroup; path = App; sourceTree = "<group>"; children = (B10000000000000000000001, B10000000000000000000002,); };
 		C10000000000000000000005 /* Renderer */ = {isa = PBXGroup; path = Renderer; sourceTree = "<group>"; children = (B10000000000000000000003, B10000000000000000000004, B10000000000000000000005, B10000000000000000000006, B10000000000000000000007,); };
@@ -44,7 +46,7 @@
 		F10000000000000000000003 /* Resources */ = {isa = PBXResourcesBuildPhase; buildActionMask = 2147483647; files = (); runOnlyForDeploymentPostprocessing = 0; };
 /* End PBXResourcesBuildPhase section */
 /* Begin PBXSourcesBuildPhase section */
-		F10000000000000000000001 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001, A10000000000000000000002, A10000000000000000000003, A10000000000000000000004, A10000000000000000000005, A10000000000000000000006, A10000000000000000000007,); runOnlyForDeploymentPostprocessing = 0; };
+		F10000000000000000000001 /* Sources */ = {isa = PBXSourcesBuildPhase; buildActionMask = 2147483647; files = (A10000000000000000000001, A10000000000000000000002, A10000000000000000000003, A10000000000000000000004, A10000000000000000000005, A10000000000000000000006, A10000000000000000000007, A10000000000000000000008,); runOnlyForDeploymentPostprocessing = 0; };
 /* End PBXSourcesBuildPhase section */
 /* Begin XCBuildConfiguration section */
 		G10000000000000000000001 /* Debug */ = {isa = XCBuildConfiguration; buildSettings = {ALWAYS_SEARCH_USER_PATHS = NO; CLANG_ENABLE_MODULES = YES; CLANG_ENABLE_OBJC_ARC = YES; IPHONEOS_DEPLOYMENT_TARGET = 18.0; SDKROOT = iphoneos; SWIFT_VERSION = 5.0; }; name = Debug; };

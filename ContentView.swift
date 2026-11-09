@@ -14,6 +14,7 @@ struct ContentView: View {
                 .multilineTextAlignment(.center)
                 .foregroundStyle(.secondary)
                 .padding(.horizontal)
+            ParallelEvidenceOverlay(status: ParallelEvidenceStatus(taskID: "unbound", state: .notRun, evidenceDigest: nil))
             Text("Check Xcode device logs for Gate 2 validation results.")
                 .font(.caption)
                 .foregroundStyle(.secondary)
