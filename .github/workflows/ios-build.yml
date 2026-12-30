@@ -18,6 +18,7 @@ jobs:
       - name: Show Xcode version
         run: xcodebuild -version
       - name: Verify project layout
+        shell: bash
         run: |
           set -eu
           test -f NeuralScene.xcodeproj/project.pbxproj
@@ -35,7 +36,7 @@ jobs:
           xcodebuild \
             -project NeuralScene.xcodeproj \
             -scheme NeuralScene \
-            -sdk iphone 17 pro\
-            -destination 'generic/platform=iOS' \
+            -sdk  "iphoneos" \
+            -destination "generic/platform=iOS" \
             CODE_SIGNING_ALLOWED=NO \
             build
